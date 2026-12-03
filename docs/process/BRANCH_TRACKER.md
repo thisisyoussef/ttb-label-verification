@@ -25,7 +25,6 @@ This file is the checked-in branch registry for normal story work.
 | Branch | Story | Lane | Status | Description | PR | Opened | Updated | Base | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `chore/TTB-000-review-animation-closeout` | `TTB-000` | `chore` | `published` | close merged tracker row for review animation stability fix | - | `2026-04-19` | `2026-04-19` | `origin/main` | opened from origin/main |
-| `chore/TTB-401-portfolio-readme-ci` | `TTB-401` | `chore` | `draft-local` | refresh the public README, add lint to CI, and license the prototype | - | `2026-12-03` | `2026-12-03` | `origin/main` | opened from origin/main |
 | `chore/TTB-WF-002-reviewer-structure-pass` | `TTB-WF-002` | `chore` | `ready-pr` | organize server and scripts into reviewer-friendly folders | #159 | `2026-04-20` | `2026-04-20` | `origin/main` | linked worktree: /Users/youss/Development/gauntlet/ttb-label-verification-wf-002-reviewer-structure |
 | `chore/TTB-WF-004-auto-prod-promotion` | `TTB-WF-004` | `chore` | `ready-pr` | automate production promotion after verified staging deploy | #160 | `2026-04-20` | `2026-04-20` | `origin/main` | linked worktree: /Users/youss/Development/gauntlet/ttb-label-verification-wf-004-auto-prod-promotion |
 | `claude/TTB-000-auth-boot-splash` | `TTB-000` | `claude` | `draft-local` | show a minimal loading splash before AuthScreen while the Material Symbols icon font streams in, so PIV/SSO buttons don't flash their raw ligature text (badge, key, info, arrow_forward) | - | `2026-04-19` | `2026-04-19` | `main` | - |
@@ -54,6 +53,7 @@ This file is the checked-in branch registry for normal story work.
 <!-- CLOSED_BRANCHES:START -->
 | Branch | Story | Lane | Final status | Description | Closed | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
+| `chore/TTB-401-portfolio-readme-ci` | `TTB-401` | `chore` | `merged` | refresh the public README, add lint to CI, and license the prototype | `2026-12-03` | merged via PR #173 |
 | `codex/TTB-000-cola-pack-loader-parity` | `TTB-000` | `codex` | `merged` | make BatchUpload Load COLA sample pack use the same full-pack loader behavior as Toolbench | `2026-04-20` | merged via PR #154 |
 | `codex/TTB-204-warning-marker-repair` | `TTB-204` | `codex` | `merged` | repair dropped (1)/(2) warning markers, soften warning mismatch review copy/icon, and route Toolbench batch sample loads through the live dual-image pack | `2026-04-20` | merged via PR #161 |
 | `codex/TTB-210-refine-warning-guard` | `TTB-210` | `codex` | `merged` | prevent refine from replacing a correct government-warning review row with weaker warning evidence | `2026-04-20` | merged via PR #163 |
