@@ -185,6 +185,9 @@ jobs:
       - name: Run tests
         run: npm run test
 
+      - name: Lint source and scripts
+        run: npm run lint
+
       - name: Run golden LLM evals
         run: npm run eval:golden
 

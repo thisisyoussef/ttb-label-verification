@@ -40,11 +40,11 @@ git push origin main
 git push origin production
 ```
 
-### Verify
+### Check the production demo
 
 ```bash
-curl https://ttb-label-verification-staging.up.railway.app/api/health
-# Expect: {"ok":true,"store":false}
+curl -fsS https://ttb-label-verification-production-f17b.up.railway.app/api/health
+# Expect status=ok and store=false in the response.
 ```
 
 ## 2. Hybrid mode (cloud primary, local fallback)

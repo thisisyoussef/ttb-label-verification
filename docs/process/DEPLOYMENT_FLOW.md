@@ -42,8 +42,7 @@ As of 2026-04-13, the checked-in scaffold is backed by live external resources:
 - Railway environments:
   - `staging` (`5f215f39-d4b2-4fbd-afcf-bd2d6644e2f9`)
   - `production` (`c0e22572-77d6-424a-84fc-d51d10d3fb8e`)
-- Staging URL: `https://ttb-label-verification-staging.up.railway.app`
-- Production URL: `https://ttb-label-verification-production-f17b.up.railway.app`
+- [Production demo](https://ttb-label-verification-production-f17b.up.railway.app/)
 - GitHub Actions secret configured: `RAILWAY_API_TOKEN`
 
 ## Local CLI rules

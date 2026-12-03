@@ -32,7 +32,8 @@
     "stitch:story": "tsx scripts/stitch/stitch-story.ts",
     "generate:label-assets": "tsx scripts/data/generate-live-label-assets.ts",
     "model:cache": "tsx scripts/local/cache-local-model.ts",
-    "demo:record": "tsx scripts/demo/record-assistant-demo.ts"
+    "demo:record": "tsx scripts/demo/record-assistant-demo.ts",
+    "lint": "oxlint --disable-unicorn-plugin -D correctness -A no-useless-escape src scripts evals vite.config.ts eval.vitest.config.ts vitest.setup.ts postcss.config.js tailwind.config.js stryker.config.mjs"
   },
   "dependencies": {
     "@google/genai": "^1.50.0",
@@ -63,6 +64,7 @@
     "autoprefixer": "^10.4.27",
     "concurrently": "^9.2.1",
     "fast-check": "^4.6.0",
+    "oxlint": "1.96.0",
     "playwright": "^1.59.1",
     "postcss": "^8.5.9",
     "tailwindcss": "^3.4.19",
