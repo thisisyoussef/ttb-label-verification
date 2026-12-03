@@ -16,11 +16,8 @@ This is the short submission brief for the current prototype. It complements the
 
 ### 2. Deployed application URL
 
-- Production review URL: [ttb-label-verification-production-f17b.up.railway.app](https://ttb-label-verification-production-f17b.up.railway.app)
-- Staging URL: [ttb-label-verification-staging.up.railway.app](https://ttb-label-verification-staging.up.railway.app)
-- Verification performed on 2026-04-19:
-  - `GET /api/health` returned `status=ok`
-  - production and staging both returned the committed prototype shell
+- [Production demo](https://ttb-label-verification-production-f17b.up.railway.app/)
+- [Production health check](https://ttb-label-verification-production-f17b.up.railway.app/api/health) returns `status: ok`.
 
 ## Current Approach
 
